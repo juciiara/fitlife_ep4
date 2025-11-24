@@ -25,5 +25,5 @@ Conteúdo do repositório:
   - Treino (N) — (N) Exercício (via Treino_Exercicio)
   - Aluno (1) — (N) Frequência
 
-## Autor
-Gerado por ChatGPT para Juciara E. Conceição — ajuste nomes/PK/FK conforme necessidade.
+## Autora
+ Juciara E. Conceição 
