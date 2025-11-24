@@ -25,5 +25,5 @@ Conteúdo do repositório:
   - Treino (N) — (N) Exercício (via Treino_Exercicio)
   - Aluno (1) — (N) Frequência
 
-## Autora
+ Autora
  Juciara E. Conceição 
